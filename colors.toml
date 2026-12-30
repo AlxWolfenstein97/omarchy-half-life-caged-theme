@@ -1,10 +1,10 @@
 mode = "dark"
 
-# Prison amber pack — C.A.G.E.D. logo glow (#D04000 sampled) + warning yellow.
+# Prison amber pack — terminal amber + alarm red.
 # Distinct from HEV Suit (hazard orange + blueprint cyan). Loud accent for
 # Limine / borders; pastel ANSI + lifted darker_background for OmaVT/TTY
 # (same slot split as Doom Eternal / Asphalt / HEV).
-accent = "#E85800"
+accent = "#EDA04A"
 selection = "#4C3623"
 muted = "#6A5A48"
 
@@ -18,22 +18,22 @@ dark_foreground = "#8A7A68"
 light_foreground = "#D4C8B0"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(E85800ee) rgba(F0C040ee) 45deg"
+hyprland_active_border = "rgba(EDA04Aee) rgba(E92B28ee) 45deg"
 hyprland_inactive_border = "rgba(50412Faa)"
 
-red = "#F87F76"
-yellow = "#F0C040"
-orange = "#E85800"
+red = "#F2605C"
+yellow = "#F0C76A"
+orange = "#EDA04A"
 green = "#A3D87D"
-cyan = "#70CFC8"
+cyan = "#66BFCC"
 blue = "#6AA6E1"
 magenta = "#EC9DC7"
 brown = "#8A5040"
 
-bright_red = "#F99A92"
-bright_yellow = "#FFE066"
+bright_red = "#F68B88"
+bright_yellow = "#F6DA9A"
 bright_green = "#BBE493"
-bright_cyan = "#95E4DD"
+bright_cyan = "#94D4DD"
 bright_blue = "#8CBBEA"
 bright_magenta = "#F3B7D5"
 icon_mark = "#F0C040"
