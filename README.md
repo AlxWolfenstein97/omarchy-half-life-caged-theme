@@ -66,6 +66,7 @@ Coming back to it later? Pick **C.A.G.E.D.** in **Appearance > Theme**.
 | 6 | The room with the thermonuclear notice |
 | 7 | The north dock and the prison van |
 | 8 | The Judgment-Bot |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark on an old amber monitor |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: an old monitor
